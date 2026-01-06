@@ -1,0 +1,380 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>dmc Channel</title>
+
+<style>
+:root{
+    --purple:#6a1b9a;
+    --yellow:#fbc02d;
+    --pink:#e91e63;
+    --bg:#f7f7f7;
+}
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:Arial, Helvetica, sans-serif;
+    scroll-behavior:smooth;
+}
+
+body{
+    background:var(--bg);
+}
+
+header{
+    background:var(--purple);
+    color:white;
+    padding:15px 50px;
+    display:flex;
+    align-items:center;
+    justify-content:space-between;
+}
+
+.logo{
+    display:flex;
+    align-items:center;
+    gap:10px;
+}
+
+.logo-img{
+    width:40px;
+    height:40px;
+}
+
+.logo-img img{
+    width:100%;
+    height:100%;
+    object-fit:contain;
+}
+
+
+nav ul{
+    list-style:none;
+    display:flex;
+    gap:25px;
+}
+
+nav ul li a{
+    text-decoration:none;
+    color:white;
+    font-weight:bold;
+    transition:0.3s;
+}
+
+nav ul li a:hover{
+    transform:scale(1.2);
+    color:var(--yellow);
+}
+
+.hero{
+    background:linear-gradient(90deg,var(--purple),var(--pink));
+    color:white;
+    text-align:center;
+    padding:70px 20px;
+}
+
+.hero button{
+    margin-top:20px;
+    padding:12px 30px;
+    background:var(--yellow);
+    border:none;
+    font-weight:bold;
+    cursor:pointer;
+}
+
+
+section{
+    padding:60px;
+}
+
+.section-title{
+    color:var(--purple);
+    margin-bottom:30px;
+    font-size:26px;
+}
+
+
+.cards{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+    gap:25px;
+}
+
+.card{
+    background:white;
+    padding:15px;
+    text-align:center;
+    border:2px solid var(--purple);
+    transition:0.3s;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+}
+
+.card:hover{
+    transform:scale(1.05);
+}
+
+
+.img-box{
+    height:170px;
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    margin-bottom:10px;
+    overflow:hidden;
+    background:#fff;
+}
+
+.img-box img{
+    width:100%;
+    height:100%;
+    object-fit:contain;  
+}
+
+.presenter-img{
+    border-radius:50%;
+    overflow:hidden;
+}
+
+.presenter-img img{
+    width:100%;
+    height:100%;
+    object-fit:cover;
+    border-radius:50%;
+}
+
+table{
+    width:100%;
+    border-collapse:collapse;
+}
+
+th,td{
+    padding:12px;
+    border:1px solid #ccc;
+    text-align:center;
+}
+
+th{
+    background:var(--purple);
+    color:white;
+}
+
+
+.social{
+    display:flex;
+    justify-content:center; 
+    gap:15px; 
+}
+
+.social a img{
+    width:40px;   
+    height:40px;
+    object-fit:contain;  
+    transition:0.3s;
+}
+
+.social a img:hover{
+    transform:scale(1.1); 
+}
+
+
+.contact{
+    background:var(--purple);
+    color:white;
+    text-align:center;
+}
+
+.contact input{
+    width:260px;
+    padding:10px;
+    margin:8px;
+}
+
+.contact button{
+    padding:10px 25px;
+    background:var(--yellow);
+    border:none;
+    font-weight:bold;
+    cursor:pointer;
+}
+.contact textarea{
+    width:260px;
+    padding:10px;
+    margin:8px 0;
+    resize:none; 
+}
+
+
+footer{
+    background:#222;
+    color:white;
+    text-align:center;
+    padding:15px;
+}
+</style>
+</head>
+
+<body>
+
+<header id="home">
+    <div class="logo">
+        <div class="logo-img">
+            <img src="dmc/pic/1290_1.png" alt="DMC Logo">
+        </div>
+        <h2>dmc</h2>
+    </div>
+
+    <nav>
+        <ul>
+            <li><a href="#programs">Programs</a></li>
+            <li><a href="#schedule">Schedule</a></li>
+            <li><a href="#presenters">Presenters</a></li>
+            <li><a href="#frequency">Frequency</a></li>
+            <li><a href="#episodes">Episodes</a></li>
+            <li><a href="#contact">Contact</a></li>
+        </ul>
+    </nav>
+</header>
+
+
+<div class="hero">
+    <h1>dmc Television Network</h1>
+    <p>Entertainment • Drama • Talk Shows</p>
+    <button>Watch Live</button>
+</div>
+
+<section id="programs">
+    <h2 class="section-title">Programs</h2>
+    <div class="cards">
+        <div class="card">
+            <div class="img-box"><img src="dmc/pic/503.webp"></div>
+            صاحبة السعادة
+        </div>
+        <div class="card">
+            <div class="img-box"><img src="dmc/pic/622.webp"></div>
+            هي وبس
+        </div>
+        <div class="card">
+            <div class="img-box"><img src="dmc/pic/2025_6_18_20_38_56_614.jpg"></div>
+            dmc مساء
+        </div>
+    </div>
+</section>
+
+
+<section id="schedule">
+    <h2 class="section-title">Daily Broadcast Schedule</h2>
+    <table>
+        <tr>
+            <th>Time</th>
+            <th>Program</th>
+            <th>Type</th>
+        </tr>
+        <tr>
+            <td>8:00 PM</td>
+            <td>Talk Show</td>
+            <td>Live</td>
+        </tr>
+        <tr>
+            <td>9:30 PM</td>
+            <td>Series</td>
+            <td>Drama</td>
+        </tr>
+    </table>
+</section>
+
+
+<section id="presenters">
+    <h2 class="section-title">dmc Presenters</h2>
+    <div class="cards">
+        <div class="card">
+            <div class="img-box presenter-img"><img src="dmc/pic/maxresdefault.jpg" alt="Presenter 1"></div>
+            ايمان الحصري
+        </div>
+        <div class="card">
+            <div class="img-box presenter-img"><img src="dmc/pic/hq720.jpg" alt="Presenter 2"></div>
+            رامي رضوان
+        </div>
+        <div class="card">
+            <div class="img-box presenter-img"><img src="dmc/pic/201903071047504750.webp" alt="Presenter 3"></div>
+            اسامة كمال
+        </div>
+    </div>
+</section>
+
+
+<section id="frequency">
+    <h2 class="section-title">Channel Frequency</h2>
+    <table>
+        <tr>
+            <th>Satellite</th>
+            <th>Frequency</th>
+            <th>Polarization</th>
+            <th>Rate</th>
+        </tr>
+        <tr>
+            <td>Nilesat</td>
+            <td>12092</td>
+            <td>Vertical</td>
+            <td>27500</td>
+        </tr>
+    </table>
+</section>
+
+
+<section id="episodes">
+    <h2 class="section-title">Latest Episodes</h2>
+    <div class="cards">
+        <div class="card">
+            <div class="img-box"><img src="dmc/pic/2331603_0.png"></div>
+            بدون سايق انذار
+        </div>
+        <div class="card">
+            <div class="img-box"><img src="dmc/pic/2331689_0.png"></div>
+            فراولة
+        </div>
+        <div class="card">
+            <div class="img-box"><img src="dmc/pic/2331553_0.png"></div>
+            بابا جه
+        </div>
+    </div>
+</section>
+
+
+<section>
+    <h2 class="section-title">Follow dmc</h2>
+    <div class="social">
+        <a href="#"><img src="dmc/pic/Facebook_icon.svg.webp" alt="Facebook"></a>
+        <a href="#"><img src="dmc/pic/xicon.png" alt="X"></a>
+        <a href="#"><img src="dmc/pic/Instagram_icon.png.webp" alt="Instagram"></a>
+        <a href="#"><img src="dmc/pic/1384060.png" alt="YouTube"></a>
+    </div>
+</section>
+
+
+<section id="contact" class="contact">
+    <h2>Contact Us</h2>
+    <input type="text" placeholder="Your Name"><br>
+    <input type="email" placeholder="Your Email"><br>
+    <textarea placeholder="Your Message" rows="5"></textarea><br>
+    <button onclick="sendMsg()">Send</button>
+</section>
+
+<footer>
+     2026 dmc Channel
+</footer>
+
+<script>
+window.onload = function(){
+    window.scrollTo(0,0);
+}
+
+function sendMsg(){
+    alert("Message sent successfully!");
+}
+</script>
+
+</body>
+</html>
